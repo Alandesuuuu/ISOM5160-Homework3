@@ -244,7 +244,11 @@ def show_prediction(prediction, n_tokens, max_tokens, was_shortened):
 
 
 def show_single_check(classifier):
-    """Render the 'check one request' section."""
+    """Render the 'check one request' section: example picker, input box and result.
+
+    Args:
+        classifier: the loaded pipeline.
+    """
     st.subheader("Check a request or log line")
     choice = st.selectbox("Start from an example, or type your own", ["(type your own)", *EXAMPLES])
     default_text = EXAMPLES.get(choice, "")
@@ -266,7 +270,11 @@ def show_single_check(classifier):
 
 
 def show_sample_test(classifier):
-    """Render the 'check my validation rows' section."""
+    """Render the 'check my validation rows' section: accuracy, error counts and table.
+
+    Args:
+        classifier: the loaded pipeline.
+    """
     st.subheader("Check 20 of my validation rows")
     st.write("These rows come from my validation split, which was held out from training. "
              "The true label is the dataset's own label.")
