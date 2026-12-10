@@ -58,10 +58,10 @@ EXAMPLES = {
 }
 
 # Known limitation seen in testing, shown under the input box.
-FORMAT_NOTE = ("Works best on query strings, URL paths and request lines like the training data. "
-               "It often flags complete access-log lines or bare requests such as "
-               "'GET /index.html HTTP/1.1' as attacks, because most full-request rows in the "
-               "dataset are attacks.")
+FORMAT_NOTE = ("Works best on query strings, URL paths and request records like the training data. "
+               "The training data has almost no short request lines and no web-server access-log "
+               "lines, so the model often flags normal ones such as 'GET /index.html HTTP/1.1' "
+               "as attacks.")
 
 
 @st.cache_resource
